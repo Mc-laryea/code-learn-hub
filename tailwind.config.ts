@@ -47,16 +47,21 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        sidebar: {
-          DEFAULT: "hsl(var(--sidebar-background))",
-          foreground: "hsl(var(--sidebar-foreground))",
-          primary: "hsl(var(--sidebar-primary))",
-          "primary-foreground": "hsl(var(--sidebar-primary-foreground))",
-          accent: "hsl(var(--sidebar-accent))",
-          "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
-          border: "hsl(var(--sidebar-border))",
-          ring: "hsl(var(--sidebar-ring))",
+        cm: {
+          primary: "hsl(var(--cm-primary))",
+          accent: "hsl(var(--cm-accent))",
+          navy: "hsl(var(--cm-navy))",
+          soft: "hsl(var(--cm-soft))",
+          bg: "hsl(var(--cm-bg))",
         },
+      },
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+        mono: ["Roboto Mono", "monospace"],
+      },
+      boxShadow: {
+        glow: "var(--glow-accent)",
+        "card-hover": "var(--shadow-card)",
       },
       borderRadius: {
         lg: "var(--radius)",
